@@ -8,4 +8,4 @@
 
 ## License
 
-MIT © [花夏](fex.onlove.cc)
+MIT © [花夏](http://fex.onlove.cc)
